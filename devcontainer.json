@@ -15,7 +15,10 @@
             ]
         }
     },
-    "workspaceFolder": "/workspace",
+    "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+    "mounts": [
+        "source=${localWorkspaceFolder},target=/workspaces/${localWorkspaceFolderBasename},type=bind"
+    ],
+    "postCreateCommand": "bash .devcontainer/install_francinette.sh",
     "remoteUser": "root"
 }
-
